@@ -75,9 +75,7 @@ export class AnthropicChatService implements IChatAdapter {
     });
   }
 
-  async chat(
-    dto: ChatMessageDto,
-  ): Promise<ChatResponseDto> {
+  async chat(dto: ChatMessageDto): Promise<ChatResponseDto> {
     // Retrieve only the most relevant knowledge base chunks for this query.
     // Design decision: TF-IDF retrieval scopes Claude's context to relevant
     // content rather than injecting all documents every time.

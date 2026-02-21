@@ -1,0 +1,111 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 4 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+5 0 obj
+<< /Length 4012 >>
+stream
+BT /F1 10 Tf 50 750 Td (Onboarding Guide - Welcome to the Team!) Tj ET
+BT /F1 10 Tf 50 736 Td () Tj ET
+BT /F1 10 Tf 50 722 Td (=== BEFORE DAY ONE ===) Tj ET
+BT /F1 10 Tf 50 708 Td (- Accept your offer letter and complete background check) Tj ET
+BT /F1 10 Tf 50 694 Td (- Sign your employment agreement \(DocuSign link emailed to you\)) Tj ET
+BT /F1 10 Tf 50 680 Td (- Set up direct deposit in the HR portal) Tj ET
+BT /F1 10 Tf 50 666 Td (- Order your equipment \(MacBook Pro 14" recommended\) via IT portal: it.company.internal) Tj ET
+BT /F1 10 Tf 50 652 Td (- You will receive your email and Slack credentials 48 hours before start date) Tj ET
+BT /F1 10 Tf 50 638 Td () Tj ET
+BT /F1 10 Tf 50 624 Td (=== DAY ONE CHECKLIST ===) Tj ET
+BT /F1 10 Tf 50 610 Td (IT Setup:) Tj ET
+BT /F1 10 Tf 50 596 Td (  1. Log in to your MacBook with your company email \(firstname.lastname@company.com\)) Tj ET
+BT /F1 10 Tf 50 582 Td (  2. Enable FileVault disk encryption \(required by security policy\)) Tj ET
+BT /F1 10 Tf 50 568 Td (  3. Install 1Password and add your company vault - invite link in welcome email) Tj ET
+BT /F1 10 Tf 50 554 Td (  4. Install Slack, Zoom, and Chrome from the company Managed Software Center) Tj ET
+BT /F1 10 Tf 50 540 Td (  5. Connect to VPN: download GlobalProtect from it.company.internal/vpn) Tj ET
+BT /F1 10 Tf 50 526 Td (  6. Set up Okta MFA on your phone \(required for all internal systems\)) Tj ET
+BT /F1 10 Tf 50 512 Td () Tj ET
+BT /F1 10 Tf 50 498 Td (First Meetings:) Tj ET
+BT /F1 10 Tf 50 484 Td (  - 9:00 AM: Welcome call with your manager) Tj ET
+BT /F1 10 Tf 50 470 Td (  - 11:00 AM: IT orientation \(Zoom link in calendar\)) Tj ET
+BT /F1 10 Tf 50 456 Td (  - 2:00 PM: HR onboarding session \(benefits enrollment, policies review\)) Tj ET
+BT /F1 10 Tf 50 442 Td (  - 4:00 PM: Team standup \(you will be introduced!\)) Tj ET
+BT /F1 10 Tf 50 428 Td () Tj ET
+BT /F1 10 Tf 50 414 Td (=== SLACK CHANNELS TO JOIN ===) Tj ET
+BT /F1 10 Tf 50 400 Td (  #general          - Company-wide announcements) Tj ET
+BT /F1 10 Tf 50 386 Td (  #engineering      - Engineering team discussion) Tj ET
+BT /F1 10 Tf 50 372 Td (  #your-team-name   - Your direct team channel \(ask your manager\)) Tj ET
+BT /F1 10 Tf 50 358 Td (  #random           - Water cooler chat, memes welcome) Tj ET
+BT /F1 10 Tf 50 344 Td (  #help-it          - IT support requests) Tj ET
+BT /F1 10 Tf 50 330 Td (  #hr-questions     - HR policy questions) Tj ET
+BT /F1 10 Tf 50 316 Td (  #learning         - Books, courses, conference shares) Tj ET
+BT /F1 10 Tf 50 302 Td () Tj ET
+BT /F1 10 Tf 50 288 Td (=== TOOLS ACCESS ===) Tj ET
+BT /F1 10 Tf 50 274 Td (Access is provisioned automatically within 24 hours of start:) Tj ET
+BT /F1 10 Tf 50 260 Td (  - Jira: jira.company.internal \(ticket tracking\)) Tj ET
+BT /F1 10 Tf 50 246 Td (  - Notion: notion.company.internal \(documentation\)) Tj ET
+BT /F1 10 Tf 50 232 Td (  - GitHub: github.com/company-org \(code repositories, request access from your team lead\)) Tj ET
+BT /F1 10 Tf 50 218 Td (  - AWS Console: request via #help-it with justification) Tj ET
+BT /F1 10 Tf 50 204 Td (  - Datadog: monitoring dashboards \(read-only by default\)) Tj ET
+BT /F1 10 Tf 50 190 Td () Tj ET
+BT /F1 10 Tf 50 176 Td (=== KEY CONTACTS ===) Tj ET
+BT /F1 10 Tf 50 162 Td (  IT Help Desk:    it@company.com  |  Slack: #help-it  |  Phone: x4357 \(HELP\)) Tj ET
+BT /F1 10 Tf 50 148 Td (  HR Department:   hr@company.com  |  Slack: #hr-questions) Tj ET
+BT /F1 10 Tf 50 134 Td (  Your Manager:    See your offer letter) Tj ET
+BT /F1 10 Tf 50 120 Td (  Office Manager:  office@company.com \(for badges, parking, desk setup\)) Tj ET
+BT /F1 10 Tf 50 106 Td (  Security:        security@company.com \(report incidents immediately\)) Tj ET
+BT /F1 10 Tf 50 92 Td () Tj ET
+BT /F1 10 Tf 50 78 Td (=== FIRST WEEK GOALS ===) Tj ET
+BT /F1 10 Tf 50 64 Td (  Day 1: Complete IT setup, meet your team, enroll in benefits) Tj ET
+BT /F1 10 Tf 50 50 Td (  Day 2: Read engineering wiki, set up local dev environment) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 1463 >>
+stream
+BT /F1 10 Tf 50 750 Td (  Day 3: Complete security awareness training \(mandatory, link in email\)) Tj ET
+BT /F1 10 Tf 50 736 Td (  Day 4: Shadow a teammate on a current project) Tj ET
+BT /F1 10 Tf 50 722 Td (  Day 5: 1-on-1 with manager to align on 30/60/90 day goals) Tj ET
+BT /F1 10 Tf 50 708 Td () Tj ET
+BT /F1 10 Tf 50 694 Td (=== 30/60/90 DAY PLAN ===) Tj ET
+BT /F1 10 Tf 50 680 Td (  30 days: Understand the product, codebase, and team processes) Tj ET
+BT /F1 10 Tf 50 666 Td (  60 days: Own and complete your first meaningful task or feature) Tj ET
+BT /F1 10 Tf 50 652 Td (  90 days: Independently contribute to sprint planning and code reviews) Tj ET
+BT /F1 10 Tf 50 638 Td () Tj ET
+BT /F1 10 Tf 50 624 Td (=== BENEFITS ENROLLMENT ===) Tj ET
+BT /F1 10 Tf 50 610 Td (Benefits enrollment must be completed within 30 days of your start date.) Tj ET
+BT /F1 10 Tf 50 596 Td (Log in to the HR portal at hr.company.internal to:) Tj ET
+BT /F1 10 Tf 50 582 Td (  - Choose your health, dental, and vision plan) Tj ET
+BT /F1 10 Tf 50 568 Td (  - Set up your 401\(k\) contribution and beneficiaries) Tj ET
+BT /F1 10 Tf 50 554 Td (  - Register for gym reimbursement) Tj ET
+BT /F1 10 Tf 50 540 Td (  - Activate your learning budget \(,500/year\)) Tj ET
+BT /F1 10 Tf 50 526 Td () Tj ET
+BT /F1 10 Tf 50 512 Td (Questions about onboarding? Reach out to hr@company.com or ask in #hr-questions.) Tj ET
+BT /F1 10 Tf 50 498 Td (We are excited to have you on the team!) Tj ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000189 00000 n 
+0000000315 00000 n 
+0000004378 00000 n 
+0000004504 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+6018
+%%EOF

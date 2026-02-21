@@ -1,0 +1,94 @@
+PTO & TIME-OFF POLICY
+Last updated: January 2025
+
+-------------------------------------------------------------
+1. VACATION DAYS
+-------------------------------------------------------------
+
+Full-time employees receive the following paid vacation days per calendar year:
+
+  - Years 0-2:   15 days
+  - Years 2-5:   20 days
+  - Years 5+:    25 days
+
+Part-time employees (20-32 hrs/week) receive 50% of the above allocation.
+Contractors and interns are not eligible for paid vacation.
+
+Vacation days are granted at the start of each calendar year (January 1).
+New hires receive a prorated allocation based on their start date.
+
+-------------------------------------------------------------
+2. ROLLOVER & EXPIRY
+-------------------------------------------------------------
+
+Unused vacation days roll over to the following year up to a maximum of 10 days.
+Any balance above 10 days is forfeited on January 1.
+
+Example: If you finish the year with 14 unused days, 10 carry over and 4 are forfeited.
+
+There is no cash payout for forfeited days.
+
+-------------------------------------------------------------
+3. APPROVAL PROCESS
+-------------------------------------------------------------
+
+To request vacation time:
+  a. Submit a request in the HR portal (hr.company.internal) at least:
+       - 2 business days in advance for 1-2 day absences
+       - 2 weeks in advance for 3-9 day absences
+       - 6 weeks in advance for absences of 10 or more consecutive days
+  b. Your manager will approve or decline within 2 business days.
+  c. Once approved, block your calendar and notify your team in Slack.
+
+Approval is subject to team coverage requirements. During major product launches
+or company-wide events, vacation requests may be limited.
+
+-------------------------------------------------------------
+4. SICK DAYS
+-------------------------------------------------------------
+
+Sick days are separate from vacation PTO and are not limited.
+Employees do not need manager approval for sick days, but should:
+  - Notify their manager via Slack as early as possible.
+  - If absent for more than 3 consecutive days, provide a doctor's note to HR.
+
+Unused sick days do not roll over or have cash value.
+
+-------------------------------------------------------------
+5. HOLIDAYS
+-------------------------------------------------------------
+
+The company observes 12 public holidays per year. The official holiday schedule
+is published in Notion at the start of each year.
+
+Employees who are required to work on a public holiday will receive an extra
+day of PTO (floating holiday) to be used within 90 days.
+
+-------------------------------------------------------------
+6. BEREAVEMENT LEAVE
+-------------------------------------------------------------
+
+  - Immediate family (spouse, child, parent, sibling): up to 5 paid days
+  - Extended family (grandparent, aunt, uncle, cousin): up to 3 paid days
+  - Close friend or colleague: up to 1 paid day
+
+Additional unpaid leave may be granted at manager discretion.
+
+-------------------------------------------------------------
+7. LEAVE OF ABSENCE
+-------------------------------------------------------------
+
+Extended personal leave of absence (up to 90 days, unpaid) may be requested
+through HR after 1 year of employment. Benefits continue during approved LOA.
+
+Contact HR at hr@company.com for medical or family care leave requests,
+which may qualify for FMLA protection.
+
+-------------------------------------------------------------
+8. CURRENT BALANCE & HISTORY
+-------------------------------------------------------------
+
+Employees can view their current PTO balance and usage history in the HR portal.
+Balances are updated every Monday. For real-time balances, contact HR directly.
+
+Questions? Email hr@company.com or message #hr-questions on Slack.
